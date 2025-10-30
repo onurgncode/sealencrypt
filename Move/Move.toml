@@ -1,0 +1,15 @@
+[package]
+name = "kahoot_seal"
+edition = "2024.beta"
+license = "MIT"
+# authors = [...]  ← Bu satırı kaldırın veya yoruma alın
+
+[dependencies]
+Sui = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "main" }
+
+[addresses]
+kahoot_seal = "0x0"
+
+[dev-dependencies]
+
+[dev-addresses]
